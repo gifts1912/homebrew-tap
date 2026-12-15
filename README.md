@@ -12,6 +12,12 @@ Standalone local-first quick-capture desktop notes app: write ideas, reading not
 brew install --cask zhiyuanvision-lang/tap/noterecall
 ```
 
+> **GitLab Mirror (faster in mainland China)**:
+> ```bash
+> brew tap zhiyuanvision-lang/tap https://gitlab.com/zhiyuanv/homebrew-tap.git
+> brew install --cask zhiyuanvision-lang/tap/noterecall
+> ```
+
 - Product Page & Mac / Windows / Ubuntu Downloads (ZH): https://www.zhiyuanv.com/noterecall.html
 - Product Page & Interactive Citation Sandbox (EN): https://www.zhiyuanv.com/en/noterecall.html
 - Comparison vs flomo, NotebookLM & Obsidian: https://www.zhiyuanv.com/en/noterecall-vs-flomo-notebooklm-obsidian.html
