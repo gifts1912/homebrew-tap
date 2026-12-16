@@ -32,12 +32,3 @@ brew install --cask zhiyuanvision-lang/tap/inkmap
 
 - Live Web Playground & Downloads: https://www.zhiyuanv.com/inkmap.html
 
-### 3. Local Markdown & Git Agent Memory · NoteButler
-
-Local Markdown + Git notes, 30-second pyramid notes, and project doc hygiene for developers and coding agents.
-
-```bash
-brew install --cask zhiyuanvision-lang/tap/notebutler
-```
-
-- Product Page: https://www.zhiyuanv.com/bothpage.html
