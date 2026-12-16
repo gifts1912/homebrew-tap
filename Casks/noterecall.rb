@@ -1,15 +1,15 @@
 cask "noterecall" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.41"
-  sha256 arm:   "1cde2ebfdf1a7868bf13523a7be350a03d5ba3925ab82e74e3527999de85789d",
-         intel: "60ec9f06429fba758eabf57c14ad053943e5759cb917eab47f1b53702e4a0f3f"
+  version "0.2.64"
+  sha256 arm:   "98293641daf309ec1314e2e8a4f152b77d10efae96ec081e7ba9057de1030388",
+         intel: "b81c1053cf1ceb9d8e30c5de2a5281763ff068f4f4687cf95bc8f76ac47d5664"
 
   url "https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-#{version}-mac-#{arch}.dmg"
   name "NoteRecall"
   name "AI Notes, Memo & Second Brain · NoteRecall"
-  desc "Local-first quick-capture notes, confirm-before-filing, and date-cited Q&A"
-  homepage "https://www.zhiyuanv.com/noterecall.html"
+  desc "GDPR-ready local-first notes, confirm-before-filing capture, and verbatim date-cited Q&A"
+  homepage "https://www.zhiyuanv.com/en/noterecall.html"
 
   depends_on macos: ">= :monterey"
 

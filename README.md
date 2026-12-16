@@ -1,4 +1,4 @@
-# Official Homebrew Tap — Zhiyuan Vision (`zhiyuanvision-lang/tap`)
+# Official Homebrew Tap — Zhiyuan Vision (`gifts1912/tap`)
 
 Official macOS Homebrew Casks (Apple Silicon & Intel, Developer ID signed & Apple notarized) for Zhiyuan Vision desktop apps:
 
@@ -9,13 +9,13 @@ Official macOS Homebrew Casks (Apple Silicon & Intel, Developer ID signed & Appl
 Standalone local-first quick-capture desktop notes app: write ideas, reading notes, lab logs, and multi-TODO daily plans in one input box, review AI-suggested filing before saving, track per-item TODO updates, and ask your notes with verbatim date-cited answers (zero hallucination).
 
 ```bash
-brew install --cask zhiyuanvision-lang/tap/noterecall
+brew install --cask gifts1912/tap/noterecall
 ```
 
 > **GitLab Mirror (faster in mainland China)**:
 > ```bash
-> brew tap zhiyuanvision-lang/tap https://gitlab.com/zhiyuanv/homebrew-tap.git
-> brew install --cask zhiyuanvision-lang/tap/noterecall
+> brew tap gifts1912/tap https://gitlab.com/zhiyuanv/homebrew-tap.git
+> brew install --cask gifts1912/tap/noterecall
 > ```
 
 - Product Page & Mac / Windows / Ubuntu Downloads (ZH): https://www.zhiyuanv.com/noterecall.html
@@ -27,7 +27,7 @@ brew install --cask zhiyuanvision-lang/tap/noterecall
 Byte-preserving two-way Markdown (`.md`) mind map, direct system clipboard image paste, and inline click-to-edit Mermaid & LaTeX desktop app.
 
 ```bash
-brew install --cask zhiyuanvision-lang/tap/inkmap
+brew install --cask gifts1912/tap/inkmap
 ```
 
 - Live Web Playground & Downloads: https://www.zhiyuanv.com/inkmap.html
