@@ -1,9 +1,9 @@
 cask "noterecall" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.64"
-  sha256 arm:   "98293641daf309ec1314e2e8a4f152b77d10efae96ec081e7ba9057de1030388",
-         intel: "b81c1053cf1ceb9d8e30c5de2a5281763ff068f4f4687cf95bc8f76ac47d5664"
+  version "0.2.108"
+  sha256 arm:   "aba45317137282d004b3c3b7971820c263c3d845fb662ce5229d9bc640ad88fb",
+         intel: "52a749abd3fd4ba7254317aa540f9830aba3c8be098d1aef9c05ef45dd564b57"
 
   url "https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-#{version}-mac-#{arch}.dmg"
   name "NoteRecall"
