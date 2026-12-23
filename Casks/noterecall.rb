@@ -1,13 +1,13 @@
 cask "noterecall" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.134"
-  sha256 arm:   "00993de8b219ba2593b94dad76ba7a0b7a18ae57d05de7fe85e821c64ce4b0b2",
-         intel: "e0f9b042acab93dc69374ddf68d5497aa5006495d2e18a96584c6ccb38f93b56"
+  version "0.2.151"
+  sha256 arm:   "8a48f88a6c2bd1b809df206b7a8f3030824625b83227c507042c640ae230f12d",
+         intel: "8dc9263ccab921887e01e9a4a2e3b37e6ddf712530b354a03f98542aa06dbc80"
 
   url "https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-#{version}-mac-#{arch}.dmg"
   name "NoteHandoff"
-  name "AI Notes & Agent Task Manager for Developers · NoteHandoff"
+  name "AI Notes & To-Do for Focus · NoteHandoff"
   desc "Local-first AI notes that answer with citations and hand tasks to agents"
   homepage "https://www.zhiyuanv.com/en/notehandoff.html"
 
