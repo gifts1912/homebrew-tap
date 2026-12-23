@@ -1,9 +1,9 @@
 cask "inkmap" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.56"
-  sha256 arm:   "c12aedbd1df532cce6d2b3cbf10e35ecca7cd42c10e2a27b450beee21691eaf7",
-         intel: "aa89f0ecd04c100296281cb1d3dc0dc314622acdc424ada23eef1a1efabb60d7"
+  version "0.3.57"
+  sha256 arm:   "218b56c83492aa4fa31d0022018ffabb08daa6bc036a530587d3de7adbbf05c2",
+         intel: "b94e366755e90bf9a7c1f635574a513bb4cecbb052c5cceadfa37f1b27818bb2"
 
   url "https://www.zhiyuanv.com/downloads/inkmap/desktop/Inkmap-latest-mac-#{arch}.dmg"
   name "Inkmap"
