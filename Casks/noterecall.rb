@@ -8,7 +8,7 @@ cask "noterecall" do
   url "https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-#{version}-mac-#{arch}.dmg"
   name "NoteHandoff"
   name "AI Notes & To-Do for Focus · NoteHandoff"
-  desc "Local-first AI notes that answer with citations and hand tasks to agents"
+  desc "Local-first AI notes with cited Q&A, 1-line AI chat conclusion docs, and agent task handoff"
   homepage "https://www.zhiyuanv.com/en/notehandoff.html"
 
   auto_updates true
