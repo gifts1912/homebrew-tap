@@ -1,9 +1,9 @@
 cask "noterecall" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.203"
-  sha256 arm:   "8e36813c7a843896c2307fcccc3766ec3135e2de0241d4f7b9190d1dce7458dc",
-         intel: "ea0e3fb84531d1ab27992ea2eb074504e82d0bf7413004e893fd7d61eaddd2e6"
+  version "0.2.206"
+  sha256 arm:   "8ca7223cbb2ce7f3a806a5be824e49e3284f7390f5d006ab870070396c35ff48",
+         intel: "9d0be727e424407a8d06550dc58cac31ab9c18584db89d744568bd4365bccc7b"
 
   url "https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteHandoff-#{version}-mac-#{arch}.dmg"
   name "NoteHandoff"
